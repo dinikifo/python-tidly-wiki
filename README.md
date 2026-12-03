@@ -399,3 +399,18 @@ macOS or Raspberry Pi hardware, and the Raspberry Pi OS system SQLite (3.40) was
 not available for testing.
 
 See `app/LICENSE` for licensing.
+
+## AI-assistance disclosure
+
+This project was created by a human author with significant assistance from
+an AI coding assistant (OpenAI’s ChatGPT / GPT-5.1 Thinking).
+
+The AI was used for:
+
+- Brainstorming the architecture and feature set.
+- Iterating on the interpreter logic and JSON runtime design.
+- Helping refine the GUI bridge and example scripts.
+- Producing and polishing documentation like this README.
+
+All code and decisions were reviewed and accepted by a human before being committed.
+
