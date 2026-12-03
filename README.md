@@ -403,7 +403,7 @@ See `app/LICENSE` for licensing.
 ## AI-assistance disclosure
 
 This project was created by a human author with significant assistance from
-an AI coding assistant (OpenAI’s ChatGPT / GPT-5.1 Thinking).
+an AI coding assistant.
 
 The AI was used for:
 
